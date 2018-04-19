@@ -1,1 +1,1 @@
-NOMAD 2018
+NOMAD &copy; 2018
