@@ -11,26 +11,30 @@ The firmware program runs once power is supplied to the chip. The program is wri
 4. `nomad-sensors` - The functions for the attached sensor modules.
 
 ## Application Interface
+### Serial control table
 
 | Command | Response |
 | --- | --- |
-| '1' | Accelerate Forward |
-| '2' | Accelerate Backwards |
-| '3' | Turn Right |
-| '4' | Turn Left |
-| '5' | Get bottom IR sensor value |
-| Any key | Stop motors |
+| `A` | Stop motors |
+| `B` | Accelerate Forward |
+| `C` | Accelerate Backwards |
+| `D` | Turn Right |
+| `E` | Turn Left |
+| `F` | Get all sensor values |
 
-## IR Control
+### Communincation Protocol
 
-| Command | Response |
-| --- | --- |
-| &uarr; | Accelerate Forward |
-| &darr; | Accelerate Backwards |
-| &rarr; | Turn Right |
-| &larr; | Turn Left |
-| `*` | Get bottom IR sensor value |
-| Any key | Stop motors |
+Each command is sent as a string of command followed by a newline character. After which it is ended with a `~`.
+
+#### Example 
+
+```text
+NOMAD Uno v2.0.0
+~
+> A\n
+Asserted
+~
+```
 
 
 
