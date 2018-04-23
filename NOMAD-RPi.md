@@ -1,4 +1,4 @@
-# NOMAD-RPi
+# Welcome to the Raspberry Pi Wiki
 
 Nomad modules for Raspberry Pi
 
