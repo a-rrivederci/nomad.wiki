@@ -1,6 +1,6 @@
-# Welcome to the Raspberry Pi Wiki
+# NOMAD RPi
 
-Nomad modules for Raspberry Pi
+Welcome to the Raspberry Pi Wiki. Nomad modules for Raspberry Pi
 
 ## Index
 
