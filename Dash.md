@@ -1,6 +1,7 @@
-# NOMAD Dashboard Wiki
+# NOMAD Dashboard
+Welcome to the dashboard wiki. The dashboard is written using ReactJs and is used for controlling robot and viewing video stream.
 
-Dashboard for controlling robot and viewing video stream.
+This project was bootstrapped using the create-react-app tool.
 
 ## Setup
 
