@@ -1,6 +1,6 @@
-# Welcome to the Firmware Wiki
+# NOMAD Uno
 
-This wiki contains the application structure and the interface used to control the current NOMAD hardware.
+Welcome to the Firmware Wiki. This wiki contains the application structure and the interface used to control the current NOMAD hardware.
 
 ## Sturcture
 
